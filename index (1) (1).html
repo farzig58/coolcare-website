@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071426">
+<meta name="description" content="CoolCare AC repair, installation, servicing and WhatsApp booking in Alinagar, Mughalsarai and Chandauli.">
+<title>CoolCare | AC Service & Repair Booking</title>
+<style>
+:root{--navy:#10243a;--blue:#1479e8;--cyan:#dff3ff;--ink:#17283b;--muted:#64748b;--bg:#f5f9fd;--line:#e3ebf3;--white:#fff;--green:#13845b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-size:1.35rem;font-weight:850;letter-spacing:-.7px;color:var(--navy)}.brand span{color:var(--blue)}.links{display:flex;gap:26px;color:#526277;font-size:.94rem}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:10px;background:var(--blue);color:white;padding:12px 19px;font-weight:750;cursor:pointer}.nav-cta{padding:10px 16px}
+.hero{background:linear-gradient(112deg,#10243a 0%,#123b61 58%,#087fc0 100%);color:white;padding:76px 0 70px;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:44px}.eyebrow{color:#9edcff;text-transform:uppercase;letter-spacing:2px;font-size:.76rem;font-weight:800}.hero h1{font-size:clamp(2.4rem,5vw,4.2rem);line-height:1.06;letter-spacing:-2px;margin:14px 0 18px}.hero p{color:#d3e7f5;max-width:540px;font-size:1.08rem}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.btn.light{background:white;color:var(--navy)}.trust{display:flex;gap:20px;flex-wrap:wrap;margin-top:28px;color:#d3e7f5;font-size:.88rem}.visual{background:linear-gradient(145deg,#e6f7ff,#b9e7ff);border-radius:28px;min-height:330px;display:grid;place-items:center;position:relative;box-shadow:0 24px 60px #061b2d55}.ac-art{font-size:8rem;filter:drop-shadow(0 15px 10px #17466a30)}.floating{position:absolute;background:#fff;color:var(--navy);padding:13px 16px;border-radius:14px;box-shadow:0 12px 30px #173b5b22;font-weight:750}.float-one{top:22px;left:-18px}.float-two{bottom:24px;right:-16px}
+.section{padding:68px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 34px}.section-head h2{font-size:2rem;letter-spacing:-.8px;margin:0 0 8px;color:var(--navy)}.section-head p{color:var(--muted);margin:0}.services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service{background:white;border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:0 8px 24px #183a5a08}.service .ico{font-size:2rem}.service h3{margin:12px 0 6px;color:var(--navy)}.service p{color:var(--muted);font-size:.94rem;min-height:48px}.price{font-weight:800;color:var(--blue);font-size:1.05rem}.service button{margin-top:15px;background:#eaf4ff;color:#1268c5;border:0;border-radius:9px;padding:10px 13px;font-weight:750;cursor:pointer}
+.booking{background:#eaf5fc}.booking-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:34px;align-items:start}.booking-copy h2{font-size:2.2rem;line-height:1.12;color:var(--navy);margin:0 0 14px}.booking-copy p{color:var(--muted)}.benefits{padding:0;list-style:none;margin-top:25px}.benefits li{margin:13px 0;color:#33485f}.benefits li:before{content:"✓";color:var(--green);font-weight:900;margin-right:10px}
+form{background:white;padding:28px;border:1px solid var(--line);border-radius:18px;box-shadow:0 16px 40px #163d5d12}.form-title{font-size:1.25rem;font-weight:800;color:var(--navy);margin-bottom:18px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:15px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}label{font-size:.87rem;font-weight:700;color:#34475c}input,select,textarea{width:100%;padding:12px 13px;border:1px solid #d6e1eb;border-radius:9px;font:inherit;color:var(--ink);background:white}input:focus,select:focus,textarea:focus{outline:3px solid #1479e822;border-color:var(--blue)}textarea{resize:vertical;min-height:82px}.submit{width:100%;margin-top:18px;padding:14px}.note{font-size:.78rem;color:var(--muted);margin:12px 0 0}.success{display:none;margin-top:14px;padding:13px;border-radius:10px;background:#e7f8ef;color:#126b47;font-weight:700}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.step{text-align:center;padding:22px}.num{width:48px;height:48px;margin:0 auto 12px;border-radius:50%;background:#dff1ff;color:#0969c7;display:grid;place-items:center;font-weight:850}.step h3{margin:8px 0;color:var(--navy)}.step p{color:var(--muted);font-size:.92rem}
+footer{background:#0d2033;color:#d4e2ee;padding:36px 0}.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}.foot strong{font-size:1.2rem;color:white}.foot small{color:#a9bdce}.foot a{color:#c9e7ff}
+@media(max-width:760px){.links{display:none}.hero{padding:54px 0}.hero-grid,.booking-grid{grid-template-columns:1fr}.visual{min-height:250px;margin:10px 12px 0}.ac-art{font-size:6rem}.services{grid-template-columns:1fr}.steps{grid-template-columns:1fr;gap:4px}.section{padding:52px 0}.fields{grid-template-columns:1fr}.field.full{grid-column:auto}.booking-copy h2{font-size:1.9rem}}
+
+/* CoolCare premium navy and gold redesign */
+:root{--navy:#071426;--blue:#d4a84f;--cyan:#f3e5c3;--ink:#edf1f7;--muted:#b7c1d0;--bg:#09182b;--line:#263750;--white:#101f34;--green:#d4a84f}
+body{background:#09182b;color:#edf1f7}
+header{background:#071426;border-bottom:1px solid #31435b}
+.brand{display:flex;align-items:center;gap:10px;color:#f5d98b;font-size:1.35rem}
+.brand .brand-name{color:#f5d98b}.logo-mark{width:43px;height:34px;color:#d4a84f;display:inline-flex}.logo-mark svg{width:100%;height:100%}
+.links{color:#d2d9e4}.links a:hover{color:#f5d98b}
+.nav-cta,.btn{background:linear-gradient(135deg,#f5d98b,#bd8b2d);color:#101a2a;box-shadow:0 8px 22px #0004}
+.hero{background:radial-gradient(circle at 80% 25%,#263b58 0,#0b1a30 42%,#061122 100%);border-bottom:1px solid #34445b}
+.eyebrow{color:#f0ce7d}.hero p{color:#d2d9e4}.btn.light{background:transparent;color:#f5d98b;border:1px solid #c99a42}.trust{color:#d2d9e4}
+.visual{background:radial-gradient(circle at 50% 40%,#1d3552,#0b192d 72%);border:1px solid #9b742f;box-shadow:0 24px 60px #0008}.ac-art{width:min(82%,340px);display:grid;place-items:center;filter:drop-shadow(0 12px 22px #0008)}.ac-art svg{width:100%;height:auto}
+.floating{background:#14243a;color:#f5d98b;border:1px solid #8f6d31;box-shadow:0 12px 30px #0006}
+.section{background:#09182b}.section-head h2,.service h3,.booking-copy h2,.step h3{color:#f5d98b}.section-head p,.service p,.booking-copy p,.step p{color:#b7c1d0}
+.service{background:#101f34;border:1px solid #34445b;box-shadow:0 12px 28px #0003}.price{color:#f5d98b}.service button{background:#2a2419;color:#f5d98b;border:1px solid #8f6d31}
+.booking{background:#0d1d32;border-top:1px solid #263750;border-bottom:1px solid #263750}.booking-copy .eyebrow{color:#f0ce7d!important}.benefits li{color:#d2d9e4}.benefits li:before{color:#e0b85d}
+form{background:#111f33;border:1px solid #3b4b62;box-shadow:0 16px 40px #0005}.form-title,label{color:#f2d58f}input,select,textarea{background:#09182b;border:1px solid #3a4b63;color:#f4f6fa}input::placeholder,textarea::placeholder{color:#8998ab}input:focus,select:focus,textarea:focus{outline:3px solid #d4a84f33;border-color:#d4a84f}.note{color:#aeb9c9}.success{background:#2a2419;color:#f5d98b;border:1px solid #8f6d31}
+.num{background:#2a2419;color:#f5d98b;border:1px solid #8f6d31}
+footer{background:#050e1b;border-top:1px solid #34445b}.foot strong{color:#f5d98b}.foot a{color:#f5d98b}
+@media(max-width:760px){.nav{height:66px}.brand{font-size:1.2rem}.logo-mark{width:38px;height:30px}}
+
+
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.gallery figure{margin:0;background:#101f34;border:1px solid #34445b;border-radius:16px;overflow:hidden}
+.gallery img{width:100%;height:210px;object-fit:cover;display:block}
+.gallery figcaption{padding:13px 15px;color:#f5d98b;font-weight:700}
+.price-panel{max-width:760px;margin:auto;padding:26px;border:1px solid #8f6d31;border-radius:18px;background:#101f34;color:#d2d9e4;text-align:center}
+.price-panel strong{color:#f5d98b}.price-panel .btn{margin-top:8px}
+.quick-actions{position:fixed;z-index:10;bottom:12px;left:50%;transform:translateX(-50%);display:flex;gap:8px;width:min(92%,420px)}
+.quick-actions a{flex:1;text-align:center;padding:13px 10px;border-radius:999px;background:#f5d98b;color:#101a2a;font-weight:800;box-shadow:0 8px 24px #0008}
+body{padding-bottom:66px}
+@media(max-width:760px){.gallery{grid-template-columns:1fr}.gallery img{height:220px}.links{display:none}}
+
+.feature-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.feature-card{background:#101f34;border:1px solid #34445b;border-radius:16px;padding:22px;color:#d2d9e4}
+.feature-card h3{color:#f5d98b;margin:0 0 8px}.feature-card p{margin:6px 0;color:#c4cedb}
+.feature-card ul{padding-left:20px;margin:10px 0}.feature-card li{margin:6px 0}
+.admin-note{border:1px dashed #d4a84f;background:#171f2c;padding:18px;border-radius:14px;color:#e8dfcb}
+@media(max-width:760px){.feature-grid{grid-template-columns:1fr}}
+
+
+/* Added customer tools */
+.tools-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.tool-card{background:#101f34;border:1px solid #34445b;border-radius:16px;padding:22px;color:#d2d9e4}
+.tool-card h3{color:#f5d98b;margin:0 0 8px}
+.tool-card p{color:#c4cedb}
+.tool-card input,.tool-card select,.tool-card textarea{margin:5px 0 10px}
+.tool-card .btn{margin-top:8px}
+.receipt-area{display:none;margin-top:16px;padding:18px;border:1px dashed #d4a84f;border-radius:12px;background:#09182b}
+.receipt-area h4{color:#f5d98b;margin:0 0 8px}
+.receipt-area p{margin:5px 0}
+@media(max-width:760px){.tools-grid{grid-template-columns:1fr}}
+@media print{body *{visibility:hidden!important}.receipt-area,.receipt-area *{visibility:visible!important}.receipt-area{display:block!important;position:absolute;left:0;top:0;width:100%;background:white!important;color:#111!important;border:1px solid #777!important}.receipt-area h4,.receipt-area p{color:#111!important}}
+
+
+/* UPI payment section */
+.payment-panel{max-width:850px;margin:auto;display:grid;grid-template-columns:260px 1fr;gap:26px;align-items:center;padding:26px;border:1px solid #8f6d31;border-radius:18px;background:#101f34;color:#d2d9e4}
+.payment-qr{background:#fff;padding:14px;border-radius:14px;text-align:center}.payment-qr img{width:100%;max-width:220px;height:auto;display:block;margin:auto}.payment-info h3{color:#f5d98b;margin:0 0 8px}.upi-id{display:inline-block;padding:10px 12px;border:1px dashed #d4a84f;border-radius:9px;color:#f5d98b;font-weight:800;overflow-wrap:anywhere}.payment-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.payment-actions .btn{margin:0}.payment-field{margin-top:14px}.payment-field label{display:block;margin-bottom:6px}.payment-field input{max-width:360px}.payment-help{font-size:.84rem;color:#b7c1d0;margin-top:12px}
+@media(max-width:760px){.payment-panel{grid-template-columns:1fr}.payment-qr{max-width:260px;margin:auto;width:100%}}
+
+
+/* CoolCare compact typography update */
+:root{--font-body:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+html{font-size:15px}
+body{font-family:var(--font-body);font-size:0.94rem;line-height:1.5}
+.brand{font-size:1.18rem}
+.links{font-size:0.86rem}
+.nav-cta,.btn{font-size:0.88rem;padding:10px 15px}
+.hero{padding-top:62px;padding-bottom:58px}
+.hero h1{font-size:clamp(2.05rem,4.5vw,3.45rem);letter-spacing:-1.4px}
+.hero p{font-size:0.98rem}
+.section{padding:54px 0}
+.section-head h2{font-size:1.72rem}
+.section-head p,.service p,.step p,.booking-copy p{font-size:0.88rem}
+.service{padding:20px}
+.service h3,.step h3,.feature-card h3,.tool-card h3{font-size:1.02rem}
+.price{font-size:0.96rem}
+.booking-copy h2{font-size:1.9rem}
+form{padding:23px}
+.form-title{font-size:1.12rem}
+label{font-size:0.82rem}
+input,select,textarea{font-size:0.9rem;padding:10px 12px}
+.note,.foot small{font-size:0.74rem}
+.feature-card,.tool-card{padding:19px;font-size:0.88rem}
+.feature-card p,.tool-card p{font-size:0.85rem}
+.price-panel{padding:22px;font-size:0.88rem}
+.gallery figcaption{font-size:0.88rem}
+.quick-actions a{font-size:0.84rem;padding:11px 9px}
+@media(max-width:760px){html{font-size:14px}.hero{padding:46px 0}.section{padding:44px 0}.section-head h2{font-size:1.55rem}.booking-copy h2{font-size:1.7rem}.nav-cta{font-size:0.82rem;padding:9px 12px}.service{padding:18px}.feature-card,.tool-card{padding:17px}}
+
+
+/* New customer experience features */
+.emergency-section{padding-top:28px;padding-bottom:28px;background:#101f34}
+.emergency-box{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:24px;border:1px solid #a77b32;border-radius:18px;background:linear-gradient(120deg,#17283d,#251f17)}
+.emergency-box h2{color:#f5d98b;margin:6px 0;font-size:1.45rem}.emergency-box p{color:#d2d9e4;margin:6px 0;max-width:690px}
+.before-after-note{margin-top:20px;padding:20px;border:1px solid #8f6d31;border-radius:16px;background:#101f34;color:#d2d9e4}
+.before-after-note strong{color:#f5d98b}.before-after-note p{margin:8px 0 14px}
+@media(max-width:760px){.emergency-box{display:block}.emergency-box .btn{margin-top:12px;width:100%}}
+
+
+/* Customer-selectable colour themes */
+.theme-toggle{border:1px solid #d4a84f;border-radius:9px;padding:9px 12px;background:#14243a;color:#f5d98b;font-weight:800;cursor:pointer;font:inherit;font-size:.82rem;white-space:nowrap}
+body.theme-blue{background:#f5f9fd;color:#17283b}
+body.theme-blue header{background:#fff;border-bottom:1px solid #e3ebf3}
+body.theme-blue .brand,body.theme-blue .brand .brand-name{color:#10243a}
+body.theme-blue .links{color:#526277}
+body.theme-blue .links a:hover{color:#1479e8}
+body.theme-blue .nav-cta,body.theme-blue .btn,body.theme-blue .quick-actions a{background:#1479e8;color:#fff;box-shadow:0 8px 22px #1479e822}
+body.theme-blue .theme-toggle{background:#eaf4ff;color:#1268c5;border-color:#1479e8}
+body.theme-blue .hero{background:linear-gradient(112deg,#10243a 0%,#123b61 58%,#087fc0 100%);border-bottom:0}
+body.theme-blue .eyebrow{color:#9edcff}
+body.theme-blue .visual{background:linear-gradient(145deg,#e6f7ff,#b9e7ff);border:0;box-shadow:0 24px 60px #061b2d22}
+body.theme-blue .floating{background:#fff;color:#10243a;border:0;box-shadow:0 12px 30px #173b5b22}
+body.theme-blue .section,body.theme-blue .booking{background:#f5f9fd;border-color:#e3ebf3}
+body.theme-blue .section-head h2,body.theme-blue .service h3,body.theme-blue .booking-copy h2,body.theme-blue .step h3{color:#10243a}
+body.theme-blue .section-head p,body.theme-blue .service p,body.theme-blue .booking-copy p,body.theme-blue .step p{color:#64748b}
+body.theme-blue .service,body.theme-blue form,body.theme-blue .feature-card,body.theme-blue .tool-card,body.theme-blue .gallery figure,body.theme-blue .price-panel{background:#fff;border:1px solid #e3ebf3;color:#33485f;box-shadow:0 8px 24px #183a5a08}
+body.theme-blue .price,body.theme-blue .feature-card h3,body.theme-blue .tool-card h3,body.theme-blue .gallery figcaption,body.theme-blue .price-panel strong{color:#1479e8}
+body.theme-blue .service button{background:#eaf4ff;color:#1268c5;border:0}
+body.theme-blue .booking-copy .eyebrow{color:#1479e8!important}
+body.theme-blue .benefits li{color:#33485f}
+body.theme-blue .benefits li:before{color:#13845b}
+body.theme-blue .form-title,body.theme-blue label{color:#34475c}
+body.theme-blue input,body.theme-blue select,body.theme-blue textarea{background:#fff;border:1px solid #d6e1eb;color:#17283b}
+body.theme-blue input::placeholder,body.theme-blue textarea::placeholder{color:#8998ab}
+body.theme-blue input:focus,body.theme-blue select:focus,body.theme-blue textarea:focus{outline:3px solid #1479e822;border-color:#1479e8}
+body.theme-blue .note{color:#64748b}
+body.theme-blue .success{background:#e7f8ef;color:#126b47;border:0}
+body.theme-blue .num{background:#dff1ff;color:#0969c7;border:0}
+body.theme-blue footer{background:#0d2033;border-top:0}
+body.theme-blue .foot strong{color:#fff}
+body.theme-blue .foot a{color:#c9e7ff}
+body.theme-blue .feature-card p,body.theme-blue .tool-card p,body.theme-blue .feature-card li{color:#526277}
+body.theme-blue .admin-note{background:#f8fbff;color:#33485f;border-color:#1479e8}
+body.theme-blue .receipt-area{background:#f8fbff;border-color:#1479e8}
+@media(max-width:760px){.theme-toggle{padding:8px 9px;font-size:.72rem}.nav{gap:8px}}
+
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#" aria-label="CoolCare home"><span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 64 44" role="img"><rect x="3" y="4" width="58" height="25" rx="6" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M12 13h40M12 20h40M18 35h28" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M24 35v5m16-5v5" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></span><span class="brand-name">CoolCare</span></a><nav class="links"><a href="#services">Services</a><a href="#emergency">Emergency</a><a href="#gallery">Photos</a><a href="#team">Team</a><a href="#policies">Checklist</a><a href="#pricing">Prices</a><a href="#location">Area</a><a href="#support">Support</a><a href="#booking">Book</a></nav><button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch website colour theme">White + Blue</button><a class="nav-cta" href="tel:+919569622727">Call now</a></div></header>
+<main>
+<section class="hero"><div class="wrap hero-grid"><div><div class="eyebrow">Premium AC care · Alinagar · Mughalsarai · Chandauli</div><h1>Cool comfort.<br><span style="color:#f5d98b">Expert care.</span></h1><p>Professional AC servicing, repair and installation at your doorstep. Book with CoolCare and get your estimate confirmed before work begins.</p><div class="hero-actions"><a class="btn light" href="#booking">Book a technician</a><a class="btn" href="#emergency" style="background:#ffffff12;border:1px solid #c99a42;color:#f5d98b">⚡ Urgent AC help</a><a class="btn" href="#services" style="background:#ffffff20;border:1px solid #ffffff55">Explore services</a></div><div class="trust"><span>✓ Convenient booking</span><span>✓ Service support</span><span>✓ Clear estimates</span></div></div><div class="visual"><div class="ac-art"><svg viewBox="0 0 300 190" role="img" aria-label="Gold outline illustration of an air conditioner"><defs><linearGradient id="gold" x1="0" x2="1"><stop stop-color="#f5d98b"/><stop offset="1" stop-color="#bd8b2d"/></linearGradient></defs><rect x="25" y="25" width="250" height="92" rx="17" fill="#0c1b31" stroke="url(#gold)" stroke-width="6"/><path d="M52 54h196M52 69h196M52 84h196" stroke="url(#gold)" stroke-width="4" stroke-linecap="round"/><circle cx="250" cy="100" r="5" fill="#f5d98b"/><path d="M80 137v17m140-17v17M65 154h170" stroke="url(#gold)" stroke-width="5" stroke-linecap="round"/><path d="M110 166l-8 12m42-12-8 12m42-12-8 12" stroke="#f5d98b" stroke-width="4" stroke-linecap="round"/></svg></div><div class="floating float-one">⚡ Quick booking</div><div class="floating float-two">🏠 At-home service</div></div></div></section>
+<section class="section emergency-section" id="emergency"><div class="wrap emergency-box"><div><div class="eyebrow">Priority assistance</div><h2>AC stopped working? Need urgent help?</h2><p>Send an urgent service request on WhatsApp. CoolCare will reply to confirm whether a same-day visit is available; urgent service is not guaranteed until confirmed.</p></div><a class="btn" href="https://wa.me/919569622727?text=Hello%20CoolCare%2C%20I%20need%20URGENT%20AC%20service.%20Please%20confirm%20the%20earliest%20available%20visit." target="_blank" rel="noopener">Request urgent help</a></div></section>
+<section class="section" id="services"><div class="wrap"><div class="section-head"><h2>Our AC services</h2><p>From routine maintenance to getting your cooling back on track.</p></div><div class="services">
+<article class="service"><div class="ico">🧼</div><h3>AC wet servicing</h3><p>Filter and indoor-unit cleaning with routine performance checks.</p><div class="price">Price on inspection</div><button type="button" data-service="AC wet servicing">Book this service →</button></article>
+<article class="service"><div class="ico">🛠️</div><h3>AC repair</h3><p>Diagnosis and repair support for cooling issues, leaks and unusual noises.</p><div class="price">Estimate after diagnosis</div><button type="button" data-service="AC repair">Book this service →</button></article>
+<article class="service"><div class="ico">❄️</div><h3>AC installation</h3><p>Installation support for split and window AC units.</p><div class="price">Price on request</div><button type="button" data-service="AC installation">Book this service →</button></article>
+<article class="service"><div class="ico">📦</div><h3>AC uninstallation</h3><p>Careful removal and preparation for shifting or replacement.</p><div class="price">Price on request</div><button type="button" data-service="AC uninstallation">Book this service →</button></article>
+<article class="service"><div class="ico">💨</div><h3>Gas check / refill</h3><p>Cooling and refrigerant inspection; refill only if needed after checking.</p><div class="price">Estimate after inspection</div><button type="button" data-service="AC gas check / refill">Book this service →</button></article>
+<article class="service"><div class="ico">🪟</div><h3>Window AC service</h3><p>Cleaning, inspection and repair support for window AC units.</p><div class="price">Price on request</div><button type="button" data-service="Window AC service">Book this service →</button></article>
+</div><p class="note" style="text-align:center;margin-top:18px">Prices are confirmed after understanding the AC type and work required. Contact CoolCare for an estimate.</p></div></section>
+
+<section class="section gallery-section" id="gallery"><div class="wrap"><div class="section-head"><h2>AC work gallery</h2><p>Sample service visuals for now. Real customer before/after photos will be added only when CoolCare supplies them and has permission to share.</p></div>
+<div class="gallery">
+<figure><img src="https://images.unsplash.com/photo-1621905251918-48416bd8575a?auto=format&fit=crop&w=900&q=80" alt="Technician working on electrical and cooling equipment" loading="lazy"><figcaption>AC repair and inspection</figcaption></figure>
+<figure><img src="https://images.unsplash.com/photo-1631545806609-8f7f6e3b8d2b?auto=format&fit=crop&w=900&q=80" alt="Air conditioner unit" loading="lazy"><figcaption>AC installation</figcaption></figure>
+<figure><img src="https://images.unsplash.com/photo-1581092918056-0c4c3acadf7b?auto=format&fit=crop&w=900&q=80" alt="Technician carrying out maintenance work" loading="lazy"><figcaption>Maintenance and servicing</figcaption></figure>
+</div><div class="before-after-note"><strong>Before &amp; after project showcase</strong><p>Want to see a real cleaning or repair result? Ask us for recent job photos on WhatsApp. We do not present sample stock photos as completed customer work.</p><a class="btn" href="https://wa.me/919569622727?text=Hello%20CoolCare%2C%20please%20share%20available%20AC%20service%20before%20and%20after%20photos." target="_blank" rel="noopener">Ask for job photos</a></div></div></section>
+<section class="section" id="pricing"><div class="wrap"><div class="section-head"><h2>Service price information</h2><p>We confirm the estimate before starting the work.</p></div>
+<div class="price-panel"><p><strong>AC servicing, repair, installation, uninstallation and gas check</strong></p><p>Final charges depend on AC type, condition, location, parts and work required. Call or WhatsApp for a clear estimate before confirming.</p><a class="btn" href="https://wa.me/919569622727?text=Hello%20CoolCare%2C%20please%20share%20your%20AC%20service%20price%20list." target="_blank" rel="noopener">Ask for price list</a></div></div></section>
+<section class="section" id="reviews"><div class="wrap"><div class="section-head"><h2>Customer feedback</h2><p>Your feedback helps CoolCare improve. We do not display unverified reviews.</p></div>
+<div class="price-panel"><p>Have you used CoolCare? Give an honest 1–5 star rating and send your comments through our feedback form.</p><a class="btn" href="#booking-tools">Rate your service</a><p class="note">Only customer feedback actually received will be considered for publication. No sample or invented testimonials are shown.</p></div></div></section>
+<section class="section location-section" id="location"><div class="wrap"><div class="section-head"><h2>Service area</h2><p>Alinagar, Mughalsarai, Chandauli – 232101</p></div>
+<div class="price-panel"><p>Contact us to confirm service availability at your address.</p><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Alinagar%2C+Mughalsarai%2C+Chandauli%2C+Uttar+Pradesh+232101" target="_blank" rel="noopener">Open service area in Google Maps</a></div></div></section>
+<section class="section" id="team"><div class="wrap"><div class="section-head"><h2>Your CoolCare service team</h2><p>Technician details are shared after your visit is confirmed.</p></div><div class="price-panel"><p><strong>Technician assignment</strong></p><p>We will confirm the assigned technician's name and visit details with you on WhatsApp before the appointment. No technician identity is assumed or displayed here.</p><a class="btn" href="https://wa.me/919569622727?text=Hello%20CoolCare%2C%20please%20share%20technician%20details%20for%20my%20booking." target="_blank" rel="noopener">Ask about technician</a></div></div></section>
+<section class="section" id="policies"><div class="wrap"><div class="section-head"><h2>Service checklist & warranty</h2><p>Know what to discuss before work begins.</p></div><div class="feature-grid"><article class="feature-card"><h3>✓ Service checklist</h3><ul><li>AC condition and cooling complaint review</li><li>Filter and accessible parts inspection</li><li>Drainage and visible leakage check</li><li>Work and estimate explained before approval</li><li>Basic operation check after service, where applicable</li></ul><p>Exact checks depend on the service requested and AC model.</p></article><article class="feature-card"><h3>Warranty / service support</h3><p>Warranty coverage, duration and exclusions can vary by job and parts used. Ask CoolCare to send the applicable terms in writing on WhatsApp before work begins.</p><a class="btn" href="https://wa.me/919569622727?text=Hello%20CoolCare%2C%20please%20send%20my%20service%20warranty%20details%20in%20writing%2C%20including%20coverage%2C%20duration%20and%20exclusions." target="_blank" rel="noopener">Request written warranty</a></article></div></div></section>
+<section class="section" id="offers"><div class="wrap"><div class="section-head"><h2>Current offers</h2><p>Ask us about any currently available service offers.</p></div><div class="price-panel"><p><strong>No discount is advertised until confirmed.</strong></p><p>Contact CoolCare to check current availability, eligible services and final pricing.</p><a class="btn" href="https://wa.me/919569622727?text=Hello%20CoolCare%2C%20are%20there%20any%20current%20AC%20service%20offers%3F" target="_blank" rel="noopener">Check offers on WhatsApp</a></div></div></section>
+<section class="section" id="support"><div class="wrap"><div class="section-head"><h2>Customer support</h2><p>Need help with a booking or service question?</p></div><div class="feature-grid"><article class="feature-card"><h3>Call CoolCare</h3><p>Speak with us about service availability and estimates.</p><a class="btn" href="tel:+919569622727">Call 9569622727</a></article><article class="feature-card"><h3>WhatsApp support</h3><p>Send your booking reference or question. We will reply to confirm next steps.</p><a class="btn" href="https://wa.me/919569622727?text=Hello%20CoolCare%2C%20I%20need%20help%20with%20a%20booking." target="_blank" rel="noopener">Chat on WhatsApp</a></article></div></div></section>
+<section class="section" id="admin"><div class="wrap"><div class="section-head"><h2>Owner booking management</h2><p>Admin dashboard setup</p></div><div class="admin-note"><strong>Dashboard activation required</strong><p>This website currently sends booking requests to WhatsApp. It does not store bookings in an online database and does not have a secure admin login yet. To activate a real dashboard with saved bookings, status updates and owner login, CoolCare needs a backend/database and secure authentication.</p><a href="https://wa.me/919569622727?text=I%20am%20the%20CoolCare%20owner.%20I%20want%20to%20set%20up%20a%20secure%20admin%20dashboard." target="_blank" rel="noopener">Discuss dashboard setup</a></div></div></section>
+
+<section class="section" id="booking-tools"><div class="wrap">
+  <div class="section-head"><h2>Booking & customer tools</h2><p>Useful tools to follow up on your AC service. Final booking confirmation is always shared by CoolCare.</p></div>
+  <div class="tools-grid">
+    <article class="tool-card"><h3>Booking status</h3><p>Enter your booking reference to ask CoolCare for the latest status. This checker sends a WhatsApp enquiry; it does not fetch a live database status yet.</p>
+      <label for="statusRef">Booking reference</label><input id="statusRef" placeholder="Example: CC123ABC">
+      <button class="btn" type="button" id="statusBtn">Check on WhatsApp</button>
+    </article>
+    <article class="tool-card"><h3>Digital service receipt</h3><p>After service, enter the agreed details to create a printable receipt. This is a customer-side receipt template, not a tax invoice or proof of payment.</p>
+      <label for="receiptName">Customer name</label><input id="receiptName" placeholder="Customer name">
+      <label for="receiptService">Service completed</label><input id="receiptService" placeholder="AC servicing / repair">
+      <label for="receiptDate">Service date</label><input id="receiptDate" type="date">
+      <label for="receiptAmount">Amount (₹)</label><input id="receiptAmount" type="number" min="0" placeholder="Amount agreed">
+      <label for="receiptRef">Booking reference (optional)</label><input id="receiptRef" placeholder="CC reference">
+      <button class="btn" type="button" id="receiptBtn">Create receipt</button>
+      <div class="receipt-area" id="receiptArea"><h4>CoolCare – Service Receipt</h4><p id="rName"></p><p id="rService"></p><p id="rDate"></p><p id="rAmount"></p><p id="rRef"></p><p>For any correction or query, contact 9569622727.</p><button class="btn" type="button" onclick="window.print()">Print / Save PDF</button></div>
+    </article>
+    <article class="tool-card"><h3>Rate your service</h3><p>Share your genuine feedback with CoolCare. Reviews are not published automatically.</p>
+      <label for="rating">Your rating</label><select id="rating"><option value="5">5 stars – Excellent</option><option value="4">4 stars – Good</option><option value="3">3 stars – Average</option><option value="2">2 stars – Needs improvement</option><option value="1">1 star – Poor</option></select>
+      <label for="reviewText">Your feedback</label><textarea id="reviewText" placeholder="Tell us about your experience"></textarea>
+      <button class="btn" type="button" id="reviewBtn">Send feedback on WhatsApp</button>
+    </article>
+    <article class="tool-card"><h3>AMC – Annual Maintenance Plan</h3><p>Interested in planned AC maintenance through the year? Ask CoolCare about available plans, covered services, visit count, pricing and terms.</p>
+      <p><strong>No plan price or coverage is assumed here.</strong> Details will be confirmed directly before purchase.</p>
+      <a class="btn" href="https://wa.me/919569622727?text=Hello%20CoolCare%2C%20please%20share%20your%20AMC%20annual%20maintenance%20plan%20details%2C%20coverage%2C%20visits%2C%20price%20and%20terms.">Ask about AMC</a>
+    </article>
+  </div>
+  <div class="admin-note" style="margin-top:18px"><strong>Important – live booking system</strong><p>These tools help send enquiries and prepare a printable receipt. Live status tracking, automatic receipts, customer accounts and saved reviews require a secure backend/database and owner login. This update does not claim those server features are active.</p></div>
+</div></section>
+
+
+<section class="section" id="payments"><div class="wrap"><div class="section-head"><h2>Pay CoolCare by UPI</h2><p>Scan the QR code with any UPI app or open your preferred UPI app to pay.</p></div>
+<div class="payment-panel"><div class="payment-qr"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAATgAAAE4CAIAAABAHXg9AAAGZ0lEQVR4nO3dQY5dNRBAUYIYsAHWwP6XwxrYALPPIAyxIktl2Td9zhBFP69/58qDovy+fT6fX4C3/Xr7AYAfEyoECBUChAoBQoUAoUKAUCFAqBAgVAgQKgQIFQKECgFChQChQoBQIUCoECBUCBAqBAgVAoQKAUKFAKFCgFAh4LepD/r9jz+nPuqof/7+63//+63n332e1Z9fufU5U3/v7vO8ZurndaJCgFAhQKgQIFQIECoECBUChAoBY3PUlak50q7dOdut+V59Hjj1/FNz18q/t11OVAgQKgQIFQKECgFChQChQoBQIeD4HHVlau702n7j1H7m6s/fmrtOzaVP76muvPbvbZcTFQKECgFChQChQoBQIUCoECBUCLg2R33N6fnY1OdP7YXuzjMr896flRMVAoQKAUKFAKFCgFAhQKgQIFQIMEf9gZ/1vaC35rq39jnrnKgQIFQIECoECBUChAoBQoUAoULAtTnqa/O0W/PSW/flvjbnPP08r/172+VEhQChQoBQIUCoECBUCBAqBAgVAo7PUd3v+t3UnPOW1+auK699b1OcqBAgVAgQKgQIFQKECgFChQChQsC3z+dz+xmSpvZIdz+/cj/w6e/nq3GiQoBQIUCoECBUCBAqBAgVAoQKAWP7qK/dK3t6jnd6j7RyH+/KrT3b0/ct3/q9OFEhQKgQIFQIECoECBUChAoBQoWA596P+tqe5K25XMWtn+v0PPa134sTFQKECgFChQChQoBQIUCoECBUCLj2ftTT+5+35qW7puaBU/u3r817p/ZCT8/nT3OiQoBQIUCoECBUCBAqBAgVAoQKAWPvRz29H7hral906vN3nb5X9ta9yq/9Xl6bG684USFAqBAgVAgQKgQIFQKECgFChYBr9/pOmZoT3tpv3PXa3zv1fU55ba/Y+1HhCxEqBAgVAoQKAUKFAKFCgFAhIPN+1Ft//vR+4+n7eHedngee/j2eduvvdaJCgFAhQKgQIFQIECoECBUChAoBY3PUqX3O0/fK7v75qTle5f7YXbfm3rfcek4nKgQIFQKECgFChQChQoBQIUCoEHD8/aivva/S3O+7yvtUV05//7e+hxUnKgQIFQKECgFChQChQoBQIUCoEHBtH3XXa/PJlam58dTn73rtez49zzw9v/V+VPhChAoBQoUAoUKAUCFAqBAgVAgY20fddXpvcOrvvXXv7mv7mXW33nNrjgpfiFAhQKgQIFQIECoECBUChAoBY/uoK/V56WvztCm3ft7K/udrnKgQIFQIECoECBUChAoBQoUAoULAtX3UXfW5aP29r6+5NZ+/xYkKAUKFAKFCgFAhQKgQIFQIECoEHN9H3fXa3PK1OeTu/PD0vujKa9/brXn1FCcqBAgVAoQKAUKFAKFCgFAhQKgQ8Ny9vrfmpa/tZ57+uaa8Nje+xftRAaFCgVAhQKgQIFQIECoECBUCxu71PX3v7pTX5n6vzUV3VX6Pr92rvMuJCgFChQChQoBQIUCoECBUCBAqBIzto56ea722d/ra3PjW81e8ds/wLicqBAgVAoQKAUKFAKFCgFAhQKgQcG0fdeXWfuOU0/uNu6a+z9f2eE97be7qRIUAoUKAUCFAqBAgVAgQKgQIFQLG5qh1p/dLb+2jnn6eyh7s6f1n9/oCQoUCoUKAUCFAqBAgVAgQKgSM3ev72j7hyu5c67W9xJXd7//WvHRqfvvaPc+nOVEhQKgQIFQIECoECBUChAoBQoWAsTnqSmWu+Nq8tPKe2F233gc79Tm3/n8BJyoECBUChAoBQoUAoUKAUCFAqBBwfI668to8bffzK89/637a03unU07/vFOcqBAgVAgQKgQIFQKECgFChQChQsC1OepXc3p/8ta8ceXWvujK6f1b70cFhAoFQoUAoUKAUCFAqBAgVAgwR/3P7hzs9H2wt+alK7vPU7k32PtRgTFChQChQoBQIUCoECBUCBAqBFybo742p3ptbnn63uDX7rOtzDNvPY8TFQKECgFChQChQoBQIUCoECBUCDg+R701h9w19R7Rlan91df2OevPM/Xv072+gFChQKgQIFQIECoECBUChAoB3z6fz+1nAH7AiQoBQoUAoUKAUCFAqBAgVAgQKgQIFQKECgFChQChQoBQIUCoECBUCBAqBAgVAoQKAUKFAKFCgFAhQKgQIFQIECoE/AugKNLdXFxHhAAAAABJRU5ErkJggg==" alt="CoolCare UPI payment QR code"><strong style="display:block;color:#10243a;margin-top:8px">Scan to pay CoolCare</strong></div>
+<div class="payment-info"><h3>UPI payment details</h3><p>UPI ID</p><div class="upi-id" id="coolcareUpi">mdshaqib539-2@okhdfcbank</div>
+<div class="payment-actions"><button class="btn" type="button" id="copyUpiBtn">Copy UPI ID</button><a class="btn" id="upiPayBtn" href="upi://pay?pa=mdshaqib539-2%40okhdfcbank&pn=CoolCare&cu=INR" style="text-decoration:none">Pay using UPI app</a></div>
+<div class="payment-field"><label for="payAmount">Amount agreed with CoolCare (₹)</label><input id="payAmount" type="number" min="1" step="0.01" placeholder="Enter agreed amount"></div>
+<div class="payment-field"><label for="utrNumber">UPI transaction reference / UTR (after payment)</label><input id="utrNumber" type="text" maxlength="40" placeholder="Enter UTR / transaction ID"></div>
+<div class="payment-actions"><button class="btn" type="button" id="paymentProofBtn">Send payment details on WhatsApp</button></div>
+<p class="payment-help">Please confirm the service amount with CoolCare before paying. After payment, enter the UTR and send it on WhatsApp. This website does not verify payments automatically; CoolCare must confirm receipt in its bank or UPI app. Never share your UPI PIN or OTP.</p>
+</div></div></div></section>
+<section class="section booking" id="booking"><div class="wrap booking-grid"><div class="booking-copy"><div class="eyebrow">Let's get you comfortable</div><h2>Book your AC service in a few steps.</h2><p>Share a few details and our team can get in touch to confirm your appointment and estimate.</p><ul class="benefits"><li>Choose the service you need</li><li>Request a date and time that suits you</li><li>Get confirmation before the visit</li></ul></div>
+<form id="bookingForm"><div class="form-title">Request a booking</div><div class="fields">
+<div class="field"><label for="name">Full name *</label><input id="name" name="name" placeholder="Your name" required></div>
+<div class="field"><label for="phone">Mobile number *</label><input id="phone" name="phone" type="tel" inputmode="numeric" pattern="[0-9 +()-]{10,16}" placeholder="Your phone number" required></div>
+<div class="field"><label for="service">Service required *</label><select id="service" name="service" required><option value="">Choose a service</option><option>AC servicing</option><option>AC repair</option><option>AC installation</option><option>AC uninstallation</option><option>AC wet servicing</option><option>AC gas check / refill</option><option>Window AC service</option></select></div>
+<div class="field"><label for="type">AC type</label><select id="type" name="type"><option>Split AC</option><option>Window AC</option><option>Other / Not sure</option></select></div>
+<div class="field"><label for="date">Preferred date *</label><input id="date" name="date" type="date" required></div>
+<div class="field"><label for="slot">Preferred time</label><select id="slot" name="slot"><option>Morning (9 AM–12 PM)</option><option>Afternoon (12 PM–3 PM)</option><option>Evening (3 PM–6 PM)</option></select></div>
+<div class="field full"><label for="address">Service address *</label><input id="address" name="address" placeholder="House / street / area / city" required></div>
+<div class="field full"><label for="details">Anything we should know?</label><textarea id="details" name="details" placeholder="Describe the issue or any access instructions (optional)"></textarea></div>
+</div><button class="btn submit" type="submit">Submit booking request</button><p class="note">Your booking details will open in WhatsApp. Please tap Send to submit your request.</p><div class="success" id="success" role="status"></div></form>
+</div></section>
+<section class="section" id="how"><div class="wrap"><div class="section-head"><h2>How it works</h2><p>A straightforward way to arrange your AC service.</p></div><div class="steps"><div class="step"><div class="num">1</div><h3>Send a request</h3><p>Choose your service and share your contact and address details.</p></div><div class="step"><div class="num">2</div><h3>Confirm the visit</h3><p>Your team contacts you to confirm availability and discuss the estimate.</p></div><div class="step"><div class="num">3</div><h3>Get it taken care of</h3><p>A technician visits at the agreed time to complete the service.</p></div></div></div></section>
+</main>
+<footer><div class="wrap foot"><div><strong>❄ CoolCare</strong><br><small>Reliable AC service, made simple.</small><br><small>Alinagar, Mughalsarai, Chandauli – 232101</small></div><div><small>Questions or bookings?</small><br><a href="tel:+919569622727">Call 9569622727</a><br><a href="https://wa.me/919569622727" target="_blank" rel="noopener">WhatsApp us</a></div><div><small>© <span id="year"></span> CoolCare. All rights reserved.</small></div></div></footer><div class="quick-actions"><a href="tel:+919569622727">Call CoolCare</a><a href="https://wa.me/919569622727" target="_blank" rel="noopener">WhatsApp</a></div>
+<script>
+const dateInput=document.getElementById('date');
+const today=new Date(); const localToday=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().slice(0,10);
+dateInput.min=localToday;
+document.getElementById('year').textContent=new Date().getFullYear();
+document.querySelectorAll('[data-service]').forEach(button=>button.addEventListener('click',()=>{document.getElementById('service').value=button.dataset.service;document.getElementById('booking').scrollIntoView({behavior:'smooth'});}));
+document.getElementById('bookingForm').addEventListener('submit',event=>{event.preventDefault();const form=new FormData(event.currentTarget);const booking=Object.fromEntries(form.entries());const ref='CC'+Math.random().toString(36).slice(2,8).toUpperCase();const success=document.getElementById('success');success.style.display='block';success.textContent=`Request reference: ${ref}. Your request is NOT confirmed yet. WhatsApp will open; tap Send, then wait for CoolCare to confirm your appointment.`;const message=`Hello CoolCare, I would like to book an AC service.\\nReference: ${ref}\\nName: ${booking.name}\\nPhone: ${booking.phone}\\nService: ${booking.service}\\nAC type: ${booking.type}\\nPreferred date: ${booking.date}\\nPreferred time: ${booking.slot}\\nAddress: ${booking.address}\\nDetails: ${booking.details||'None'}`;const waUrl=`https://wa.me/919569622727?text=${encodeURIComponent(message)}`;window.location.href=waUrl;});
+
+document.getElementById('statusBtn').addEventListener('click',()=>{
+  const ref=document.getElementById('statusRef').value.trim();
+  if(!ref){alert('Please enter your booking reference.');return;}
+  const msg=`Hello CoolCare, please share the latest status of my booking. Reference: ${ref}`;
+  window.location.href='https://wa.me/919569622727?text='+encodeURIComponent(msg);
+});
+document.getElementById('reviewBtn').addEventListener('click',()=>{
+  const rating=document.getElementById('rating').value;
+  const feedback=document.getElementById('reviewText').value.trim();
+  const msg=`Hello CoolCare, my service rating is ${rating}/5 stars. Feedback: ${feedback||'No written comment.'}`;
+  window.location.href='https://wa.me/919569622727?text='+encodeURIComponent(msg);
+});
+document.getElementById('receiptBtn').addEventListener('click',()=>{
+  const name=document.getElementById('receiptName').value.trim();
+  const service=document.getElementById('receiptService').value.trim();
+  const date=document.getElementById('receiptDate').value;
+  const amount=document.getElementById('receiptAmount').value;
+  const ref=document.getElementById('receiptRef').value.trim();
+  if(!name||!service||!date||amount===''){alert('Please fill customer name, service, date and amount.');return;}
+  document.getElementById('rName').textContent='Customer: '+name;
+  document.getElementById('rService').textContent='Service: '+service;
+  document.getElementById('rDate').textContent='Date: '+date;
+  document.getElementById('rAmount').textContent='Amount: ₹'+amount;
+  document.getElementById('rRef').textContent='Reference: '+(ref||'Not provided');
+  document.getElementById('receiptArea').style.display='block';
+  document.getElementById('receiptArea').scrollIntoView({behavior:'smooth',block:'center'});
+});
+
+
+const upiId='mdshaqib539-2@okhdfcbank';
+document.getElementById('copyUpiBtn').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(upiId);alert('UPI ID copied.');}catch(e){alert('UPI ID: '+upiId);}});
+document.getElementById('upiPayBtn').addEventListener('click',function(e){const amount=document.getElementById('payAmount').value;if(amount && Number(amount)>0){const url='upi://pay?'+new URLSearchParams({pa:upiId,pn:'CoolCare',am:amount,cu:'INR'}).toString();this.href=url;}else{this.href='upi://pay?'+new URLSearchParams({pa:upiId,pn:'CoolCare',cu:'INR'}).toString();}});
+document.getElementById('paymentProofBtn').addEventListener('click',()=>{const amount=document.getElementById('payAmount').value.trim();const utr=document.getElementById('utrNumber').value.trim();if(!amount||Number(amount)<=0){alert('Please enter the amount agreed with CoolCare.');return;}if(!utr){alert('Please enter the UTR / transaction reference after making payment.');return;}const msg=`Hello CoolCare, I have made a UPI payment.\nAmount: ₹${amount}\nUPI ID: ${upiId}\nUTR / Transaction reference: ${utr}\nPlease verify and confirm receipt.`;window.location.href='https://wa.me/919569622727?text='+encodeURIComponent(msg);});
+
+const themeToggle=document.getElementById('themeToggle');
+themeToggle.addEventListener('click',()=>{
+  const isBlue=document.body.classList.toggle('theme-blue');
+  themeToggle.textContent=isBlue?'Black + Gold':'White + Blue';
+  themeToggle.setAttribute('aria-label',isBlue?'Switch to Black and Gold theme':'Switch to White and Blue theme');
+});
+</script>
+</body></html>
